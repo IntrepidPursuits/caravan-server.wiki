@@ -42,4 +42,32 @@ Next, it looks for an existing GoogleIdentity with the google_uid it just got fr
 
 If no GoogleIdentity exists yet with that google_uid, the ```GoogleAuthenticator``` will create a new one and a corresponding User based on this information from ```token_hash```. 
 
-```GoogleAuthenticator``` **returns an array containing the relevant User and GoogleIdentity objects** (provided it was passed a valid token and the ```GoogleTokenValidator``` thus returned "true" and set the "token_hash" appropriately.
+```GoogleAuthenticator``` **returns an array containing the relevant User and GoogleIdentity objects** (provided it was passed a valid token and the ```GoogleTokenValidator``` thus returned "true" and set the "token_hash" appropriately).
+
+Watch it work!
+```
+[1] pry(main)> result = GoogleAuthenticator.perform("valid_google_token")
+  GoogleIdentity Load (0.4ms)  SELECT  "google_identities".* FROM "google_identities" WHERE "google_identities"."uid" = $1 LIMIT $2  [["uid", "118041628242866040308"], ["LIMIT", 1]]
+   (0.2ms)  BEGIN
+  User Load (0.3ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", "05c541c9-841b-4152-85c6-82cf60ca5e92"], ["LIMIT", 1]]
+  GoogleIdentity Exists (0.4ms)  SELECT  1 AS one FROM "google_identities" WHERE "google_identities"."email" = $1 AND ("google_identities"."id" != $2) LIMIT $3  [["email", "rkonikoff@intrepid.io"], ["id", "c20d1ec9-0a1a-4688-a602-dacb4dde58ed"], ["LIMIT", 1]]
+  GoogleIdentity Exists (0.2ms)  SELECT  1 AS one FROM "google_identities" WHERE "google_identities"."uid" = $1 AND ("google_identities"."id" != $2) LIMIT $3  [["uid", "118041628242866040308"], ["id", "c20d1ec9-0a1a-4688-a602-dacb4dde58ed"], ["LIMIT", 1]]
+  GoogleIdentity Exists (0.2ms)  SELECT  1 AS one FROM "google_identities" WHERE "google_identities"."user_id" = $1 AND ("google_identities"."id" != $2) LIMIT $3  [["user_id", "05c541c9-841b-4152-85c6-82cf60ca5e92"], ["id", "c20d1ec9-0a1a-4688-a602-dacb4dde58ed"], ["LIMIT", 1]]
+   (0.1ms)  COMMIT
+   (0.1ms)  BEGIN
+   (0.1ms)  COMMIT
+=> [#<User:0x007fb81402a750
+  id: "05c541c9-841b-4152-85c6-82cf60ca5e92",
+  name: "Riki Konikoff",
+  created_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00,
+  updated_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00>,
+ #<GoogleIdentity:0x007fb81257ebb8
+  id: "c20d1ec9-0a1a-4688-a602-dacb4dde58ed",
+  email: "rkonikoff@intrepid.io",
+  image: "https://lh4.googleusercontent.com/-2KGQauB9ezg/AAAAAAAAAAI/AAAAAAAAAAs/92F79-o1zFA/s96-c/photo.jpg",
+  provider: "google",
+  uid: "118041628242866040308",
+  user_id: "05c541c9-841b-4152-85c6-82cf60ca5e92",
+  created_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00,
+  updated_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00>]
+```
