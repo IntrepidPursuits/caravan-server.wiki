@@ -45,3 +45,24 @@ Sample response
     }
 }
 ```
+
+***
+Sample bad request:
+```
+POST /api/v1/cars HTTP/1.1
+Host: localhost:3000
+params: { car: {} }.to_json
+headers: application/vnd.caravan-server.com; version=1
+Cache-Control: no-cache
+Postman-Token: 7645d4a5-f02f-6fd0-5a6b-13e940037ae5
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+```
+Sample bad response
+```
+{
+    "status": 400,
+    "error": "Bad Request",
+    "exception": "#<ActionController::ParameterMissing: param is missing or the value is empty: car>",
+    "traces": {...}
+}
+```
