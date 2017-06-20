@@ -77,7 +77,7 @@ Watch it work!
 ***
 In order to test the GoogleAuthenticator, you will have to stub the GoogleTokenValidator. You can do this as follows:
 ```
-GoogleAuthenticator.any_instance.stub("token_valid?").and_return(true)
+GoogleAuthenticator.any_instance.stub(:token_valid?).and_return(true)
 GoogleAuthenticator.any_instance.stub(:token_hash).and_return(user_info)
 ```
 ^where user_info is a hash like ```token_hash``` containing usable user data.
