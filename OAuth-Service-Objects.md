@@ -1,4 +1,4 @@
-First, create a service object called ```GoogleTokenValidator```. 
+First, I created a service object called ```GoogleTokenValidator```. 
 
 This class should:
 * take in a google access token (in string format)
