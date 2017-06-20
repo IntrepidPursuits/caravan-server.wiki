@@ -73,3 +73,5 @@ Watch it work!
   created_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00,
   updated_at: Tue, 20 Jun 2017 19:12:30 UTC +00:00>]
 ```
+
+[More info on backend auth with google](https://developers.google.com/identity/sign-in/web/backend-auth)
