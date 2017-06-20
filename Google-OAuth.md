@@ -1,3 +1,5 @@
+```POST /auths``` endpoint:
+
 Sample Request
 ```
 POST /api/v1/auths HTTP/1.1
