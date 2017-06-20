@@ -33,6 +33,8 @@ If you've gotten this far, it's time to set what I call the "token_hash". This i
 If you were able to set that, you can go ahead and return ```true```.
 
 
+***
+
 
 Now, time for the ```GoogleAuthenticator```, the all-important class that will actually take that information and turn it into a User and GoogleIdentity for you.
 
@@ -46,7 +48,7 @@ If no GoogleIdentity exists yet with that google_uid, the ```GoogleAuthenticator
 
 Watch it work!
 ```
-[1] pry(main)> result = GoogleAuthenticator.perform("valid_google_token")
+[1] pry(main)> GoogleAuthenticator.perform("valid_google_token")
   GoogleIdentity Load (0.4ms)  SELECT  "google_identities".* FROM "google_identities" WHERE "google_identities"."uid" = $1 LIMIT $2  [["uid", "118041628242866040308"], ["LIMIT", 1]]
    (0.2ms)  BEGIN
   User Load (0.3ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", "05c541c9-841b-4152-85c6-82cf60ca5e92"], ["LIMIT", 1]]
