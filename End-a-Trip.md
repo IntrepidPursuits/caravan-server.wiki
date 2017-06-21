@@ -1,0 +1,40 @@
+End a trip by updating a car's status: ```PATCH /api/v1/cars/:id```
+
+***
+Sample Request
+```
+PATCH /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339 HTTP/1.1
+Host: localhost:3000
+Accept: application/vnd.caravan-server.com; version=1
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: bdf418ca-1363-eb89-9999-b3e2c378aaf9
+
+{ "status": 2 }
+```
+Sample Response
+```
+{
+    "car": {
+        "id": "ed06db29-49cd-4744-8def-3200e90bb339",
+        "max_seats": 1,
+        "name": "My Car",
+        "status": "arrived",
+        "passengers": [],
+        "trip": {
+            "code": "294820",
+            "creator": {
+                "id": "05c541c9-841b-4152-85c6-82cf60ca5e92",
+                "name": "Riki Konikoff"
+            },
+            "departing_on": "-4712-01-01T00:00:00.000Z",
+            "destination_address": "123 Main St",
+            "destination_latitude": "1.37345",
+            "destination_longitude": "2.284735",
+            "id": "67944e41-94b8-4771-81d5-0ef166e98858",
+            "name": "My Trip"
+        },
+        "locations": []
+    }
+}
+```
