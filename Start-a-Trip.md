@@ -1,5 +1,8 @@
 You "start" a trip by changing your car's status from 0 to 1. 
 ```PATCH /api/v1/cars/:id```
+
+***
+
 Sample Request
 ```
 PATCH /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339 HTTP/1.1
