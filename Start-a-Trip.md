@@ -1,11 +1,11 @@
 You "start" a trip by changing your car's status from 0 to 1. 
-```PATCH /api/v1/cars/:id```
+```POST api/v1/cars/:id/statuses```
 
 ***
 
 Sample Request
 ```
-PATCH /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339 HTTP/1.1
+POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/statuses HTTP/1.1
 Host: localhost:3000
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
@@ -13,6 +13,17 @@ Cache-Control: no-cache
 Postman-Token: 219b5158-f81c-a75a-8977-fb89fb83fe64
 
 { "status": 1 }
+```
+Alternate Sample Request
+```
+POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/statuses HTTP/1.1
+Host: localhost:3000
+Accept: application/vnd.caravan-server.com; version=1
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: 219b5158-f81c-a75a-8977-fb89fb83fe64
+
+{ "status": "in_transit" }
 ```
 Sample Response
 ```
