@@ -27,9 +27,9 @@ Sample Response
             "google_identity": {
                 "id": "c20d1ec9-0a1a-4688-a602-dacb4dde58ed",
                 "email": "rkonikoff@intrepid.io",
-                "image": "https://lh4.googleusercontent.com/-2KGQauB9ezg/AAAAAAAAAAI/AAAAAAAAAAs/92F79-o1zFA/s96-c/photo.jpg",
+                "image": "https://a_photo.jpg",
                 "provider": "google",
-                "uid": "118041628242866040308",
+                "uid": "029438462839",
                 "user_id": "05c541c9-841b-4152-85c6-82cf60ca5e92",
                 "created_at": "2017-06-20T19:12:30.763Z",
                 "updated_at": "2017-06-20T19:12:30.763Z"
