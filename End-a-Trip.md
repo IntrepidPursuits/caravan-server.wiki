@@ -1,9 +1,9 @@
-End a trip by updating a car's status: ```PATCH /api/v1/cars/:id```
+End a trip by updating a car's status: ```POST /api/v1/cars/:id/statuses```
 
 ***
 Sample Request
 ```
-PATCH /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339 HTTP/1.1
+POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/statuses HTTP/1.1
 Host: localhost:3000
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
@@ -12,6 +12,19 @@ Postman-Token: bdf418ca-1363-eb89-9999-b3e2c378aaf9
 
 { "status": 2 }
 ```
+
+Alternate Sample Request
+```
+POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/statuses HTTP/1.1
+Host: localhost:3000
+Accept: application/vnd.caravan-server.com; version=1
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: bdf418ca-1363-eb89-9999-b3e2c378aaf9
+
+{ "status": "arrived" }
+```
+
 Sample Response
 ```
 {
