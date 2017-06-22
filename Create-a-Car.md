@@ -11,6 +11,7 @@ Postman-Token: eb8a3f54-5c62-7088-feb4-0d3c89981790
 	"car": {
 		"trip_id": "ca7359b6-2b3f-4d00-b365-08ca4612a946",
 		"max_seats": 1,
+                "name": "My Cool Car",
 		"status": 0
 	}
 }
@@ -21,6 +22,7 @@ Sample response
     "car": {
         "id": "f2259b8e-d7e6-4fec-ac86-92d0edfe7b09",
         "max_seats": 1,
+        "name": "My Cool Car",
         "status": "not_started",
         "trip": {
             "created_at": "2017-06-19T14:45:10.954Z",
