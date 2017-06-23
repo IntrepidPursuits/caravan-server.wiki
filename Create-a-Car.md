@@ -16,8 +16,7 @@ Postman-Token: a0615c58-6ed2-9d4e-629a-4c3d026dd02a
 	"car": {
 		"trip_id": "39a3f78d-8583-42ca-bf98-3a0c5781b9cd",
 		"max_seats": 1,
-                "name": "Love Bug",
-		"status": 0
+                "name": "Love Bug"
 	}
 }
 ```
