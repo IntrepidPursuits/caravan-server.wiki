@@ -1,5 +1,9 @@
 View a user's trips at the ```/api/v1/users/:user_id/trips``` endpoint.
 
+Requirements:
+* User must be logged in
+***
+
 Sample Request:
 ```
 GET /api/v1/users/05c541c9-841b-4152-85c6-82cf60ca5e92/trips HTTP/1.1
