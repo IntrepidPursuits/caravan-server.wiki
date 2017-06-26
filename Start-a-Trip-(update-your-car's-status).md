@@ -1,5 +1,5 @@
 # PATCH api/v1/cars/:id/status
-You "start" a trip by changing your car's status from 0 to 1 or "not_started" to "in_transit". You "end" a trip by changing the status to 2 ("arrived").
+You "start" a trip by changing your car's status from 0 to 1 or "not_started" to "in_transit".
 
 Requirements: 
 * The user must be authenticated.
