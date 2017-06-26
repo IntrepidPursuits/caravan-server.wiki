@@ -1,4 +1,11 @@
-```POST /auths``` endpoint:
+A request to ```POST /auths``` will log a user in to the app. 
+
+Requirements:
+* User must have a valid google account (with name and profile picture).
+
+
+Save the "access_token" from the response for access to the rest of the app. The other endpoints will all ask for this token as part of your request.
+***
 
 Sample Request
 ```
