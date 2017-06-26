@@ -1,4 +1,4 @@
-# POST /cars/:car_id/locations
+# POST api/v1/cars/:car_id/locations
 
 Requirements:
 * The user must be authenticated
