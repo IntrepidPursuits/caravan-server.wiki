@@ -1,4 +1,4 @@
-# POST /signups
+# POST api/v1/signups
 
 Requirements:
 * The user must be authenticated
