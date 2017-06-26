@@ -1,4 +1,4 @@
-# GET /trips/:trip_id/locations
+# GET api/v1/trips/:trip_id/locations
 
 This endpoint returns the most recent locations for each car in a trip (same data you get back when you add a location to a car).
 
