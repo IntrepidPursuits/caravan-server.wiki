@@ -1,5 +1,9 @@
-You "start" a trip by changing your car's status from 0 to 1. 
-```PATCH api/v1/cars/:id/status```
+You "start" a trip by changing your car's status from 0 to 1 or "not_started" to "in_transit". The relevant HTTP request is ```PATCH api/v1/cars/:id/status```.
+
+
+Requirements: 
+* User must be logged in (this will be added to the sample request when this feature is merged into master).
+* User must be signed up for the car and the trip it belongs to.
 
 ***
 
