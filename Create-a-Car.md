@@ -1,4 +1,4 @@
-# POST /cars
+# POST api/v1/cars
 
 NOTE: In the future, this will automatically sign up a user to be in that car, so the response will include the current user in the list of passengers.
 
