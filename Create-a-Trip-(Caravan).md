@@ -1,6 +1,6 @@
 # POST api/v1/trips
 
-NOTE: In the future, we will automatically sign up the current user for that trip. See CAR-65.
+NOTE: This will be valid once CAR-65 is merged.
 
 Example request:
 ```
@@ -8,13 +8,14 @@ POST /api/v1/trips HTTP/1.1
 Host: localhost:3000
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDA4MzU3NDV9.K3-qto4hrCm9OIXO7NFHDrTYjIVol7DGB-O0Q93naKc
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDEwOTM0NTF9.JuywpZpyYBMZtLORRpoLqwX0PtmxDrxezlZhOXZkZCM
 Cache-Control: no-cache
-Postman-Token: 9b0119b9-336f-77d6-583d-399d524112c0
+Postman-Token: 202883e8-67ef-00be-ebe5-c901d088e20c
 
 { 
 	"trip": {
-		 "name": "Intrepid BBQ",
+		"creator_id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
+		 "name": "Apprentice Party",
 		 "departing_on": "Thu, 01 Jan -4712 00:00:00 UTC +00:00",
 		 "destination_address": "150 First St, Cambridge, MA",
 		 "destination_latitude": "123.2341",
@@ -27,11 +28,11 @@ Example response:
 ```
 {
     "trip": {
-        "id": "39a3f78d-8583-42ca-bf98-3a0c5781b9cd",
-        "created_at": "2017-06-23T18:49:42.256Z",
-        "updated_at": "2017-06-23T18:49:42.256Z",
+        "id": "7efb0218-2823-4704-a6c8-7d4a4a77f819",
+        "created_at": "2017-06-26T18:26:16.005Z",
+        "updated_at": "2017-06-26T18:26:16.005Z",
         "cars": [],
-        "code": "191450",
+        "code": "724604",
         "creator": {
             "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
             "created_at": "2017-06-21T16:28:55.476Z",
@@ -52,14 +53,15 @@ Example response:
         "destination_address": "150 First St, Cambridge, MA",
         "destination_latitude": "123.2341",
         "destination_longitude": "345.2344",
-        "name": "Intrepid BBQ",
-        "signed_up_users": [],
-        "invite_code": {
-            "id": "21d234cd-f2a2-420a-85c7-07a76bd687f1",
-            "code": "191450"
-        },
-        "signups": [],
-        "users": []
+        "name": "Apprentice Party",
+        "signed_up_users": [
+            {
+                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
+                "name": "Marjie Lam",
+                "created_at": "2017-06-21T16:28:55.476Z",
+                "updated_at": "2017-06-21T16:28:55.476Z"
+            }
+        ]
     }
 }
 ```
