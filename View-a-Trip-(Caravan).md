@@ -1,4 +1,4 @@
-# GET /trips/:id
+# GET api/v1/trips/:id
 
 Example request: 
 ```
