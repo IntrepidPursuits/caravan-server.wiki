@@ -3,6 +3,7 @@
 Requirements:
 * User must be logged in
 * User must be signed up for the car's trip
+* The car must exist (you need a valid car id in order to view a car)
 ***
 
 Sample Request
