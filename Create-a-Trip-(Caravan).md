@@ -1,4 +1,4 @@
-# POST /trips
+# POST api/v1/trips
 
 NOTE: In the future, we will automatically sign up the current user for that trip. See CAR-65.
 
