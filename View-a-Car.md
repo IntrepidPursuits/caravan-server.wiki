@@ -1,5 +1,10 @@
 ```GET /api/v1/cars/:id```
 
+Requirements:
+* User must be logged in
+* User must be signed up for the car's trip
+***
+
 Sample Request
 ```
 GET /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339 HTTP/1.1
