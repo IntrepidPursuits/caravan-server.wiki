@@ -1,7 +1,7 @@
-View a user's trips at the ```/api/v1/users/:user_id/trips``` endpoint.
+# POST /api/v1/users/:user_id/trips
 
 Requirements:
-* User must be logged in
+* The user must be authenticated
 ***
 
 Sample Request:
