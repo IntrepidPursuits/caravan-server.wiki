@@ -1,59 +1,100 @@
-You "end" a trip by changing your car's status from 1 to 2 or "in_transit" to "arrived". The relevant HTTP request is PATCH api/v1/cars/:id/status.
-
+# PATCH api/v1/cars/:id/status
+You "end" a trip by changing your car's status from 1 to 2 or "in_transit" to "arrived".
 
 Requirements:
-* User must be logged in (this will be added to the sample request when this feature is merged into master).
-* User must be signed up for the car and the trip it belongs to.
+* The user must be authenticated
+* The user must be signed up for the car and the trip it belongs to
 
 
 ***
-Sample Request
+Example Request:
 ```
-POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/status HTTP/1.1
+PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
 Host: localhost:3000
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDEwODE5MDB9.ETMJyn2Rl9ccX65W_xaZbu00IE9lfGCbyrCfSOKZ5Jo
 Cache-Control: no-cache
-Postman-Token: bdf418ca-1363-eb89-9999-b3e2c378aaf9
+Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
 
 { "status": 2 }
 ```
 
-Alternate Sample Request
+Alternate Example Request (with a string):
 ```
-POST /api/v1/cars/ed06db29-49cd-4744-8def-3200e90bb339/status HTTP/1.1
+PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
 Host: localhost:3000
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDEwODE5MDB9.ETMJyn2Rl9ccX65W_xaZbu00IE9lfGCbyrCfSOKZ5Jo
 Cache-Control: no-cache
-Postman-Token: bdf418ca-1363-eb89-9999-b3e2c378aaf9
+Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
 
 { "status": "arrived" }
 ```
 
-Sample Response
+Example Response:
 ```
 {
     "car": {
-        "id": "ed06db29-49cd-4744-8def-3200e90bb339",
+        "id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
+        "created_at": "2017-06-21T16:29:29.802Z",
+        "updated_at": "2017-06-26T15:30:45.017Z",
         "max_seats": 1,
-        "name": "My Car",
+        "name": "Tweety",
         "status": "arrived",
-        "passengers": [],
+        "passengers": [
+            {
+                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
+                "created_at": "2017-06-21T16:28:55.476Z",
+                "updated_at": "2017-06-21T16:28:55.476Z",
+                "name": "Marjie Lam",
+                "email": "mlam@intrepid.io"
+            }
+        ],
         "trip": {
-            "code": "294820",
+            "id": "e855af21-ea03-4bc0-8d6d-d034cff25eb5",
+            "created_at": "2017-06-21T16:29:22.709Z",
+            "updated_at": "2017-06-21T16:29:22.709Z",
+            "code": "62970a",
             "creator": {
-                "id": "05c541c9-841b-4152-85c6-82cf60ca5e92",
-                "name": "Riki Konikoff"
+                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
+                "created_at": "2017-06-21T16:28:55.476Z",
+                "updated_at": "2017-06-21T16:28:55.476Z",
+                "name": "Marjie Lam"
             },
             "departing_on": "-4712-01-01T00:00:00.000Z",
-            "destination_address": "123 Main St",
-            "destination_latitude": "1.37345",
-            "destination_longitude": "2.284735",
-            "id": "67944e41-94b8-4771-81d5-0ef166e98858",
-            "name": "My Trip"
+            "destination_address": "123 sesame st",
+            "destination_latitude": "1.233235",
+            "destination_longitude": "3.453453",
+            "name": "Ski Trip"
         },
-        "locations": []
+        "locations": [
+            {
+                "id": "96afe5a8-635f-47c4-b4b3-d4f3d0b2f5fe",
+                "car_id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
+                "latitude": "3.492",
+                "longitude": "4.103",
+                "created_at": "2017-06-21T17:54:56.074Z",
+                "updated_at": "2017-06-21T17:54:56.074Z"
+            },
+            {
+                "id": "089319cc-c3e6-4b18-a377-cbeb6662d706",
+                "car_id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
+                "latitude": "1.0",
+                "longitude": "2.0",
+                "created_at": "2017-06-21T18:33:08.242Z",
+                "updated_at": "2017-06-21T18:33:08.242Z"
+            },
+            {
+                "id": "432c1c87-480c-4566-b508-ef06c35524c4",
+                "car_id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
+                "latitude": "1.0",
+                "longitude": "2.0",
+                "created_at": "2017-06-21T18:33:31.889Z",
+                "updated_at": "2017-06-21T18:33:31.889Z"
+            }
+        ]
     }
 }
 ```
