@@ -2,6 +2,9 @@
 
 NOTE: Soon, users will automatically be signed up when they create a trip, so the creator will be listed in the list of signed up users in the response.
 
+Requirements:
+* The user must be authenticated
+
 Example request:
 ```
 POST /api/v1/trips HTTP/1.1
