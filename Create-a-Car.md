@@ -5,7 +5,7 @@ NOTE: In the future, this will automatically sign up a user to be in that car, s
 Sample request
 ```
 POST /api/v1/cars HTTP/1.1
-Host: localhost:3000
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
 Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDA4MzU3NDV9.K3-qto4hrCm9OIXO7NFHDrTYjIVol7DGB-O0Q93naKc
