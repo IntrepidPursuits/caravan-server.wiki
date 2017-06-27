@@ -1,5 +1,9 @@
 # GET api/v1/trips/:id
 
+Requirements:
+* The user must be authenticated
+
+
 Example request: 
 ```
 GET /api/v1/trips/e855af21-ea03-4bc0-8d6d-d034cff25eb5 HTTP/1.1
