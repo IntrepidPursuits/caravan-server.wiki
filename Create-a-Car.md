@@ -2,7 +2,10 @@
 
 NOTE: In the future, this will automatically sign up a user to be in that car, so the response will include the current user in the list of passengers.
 
-Sample request
+Requirements:
+* The user must be authenticated
+
+Example Request:
 ```
 POST /api/v1/cars HTTP/1.1
 Host: caravan-server-staging.herokuapp.com
@@ -21,7 +24,7 @@ Postman-Token: a0615c58-6ed2-9d4e-629a-4c3d026dd02a
 }
 ```
 
-Sample response
+Example Response:
 ```
 {
     "car": {
