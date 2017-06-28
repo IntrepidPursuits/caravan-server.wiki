@@ -6,7 +6,10 @@ Required:
 * The car exists, and belongs to the correct trip
 * As of right now, only one user can sign up for a given car; if that changes in the future, this endpoint will need to certify that the number of users in the car does not exceed the number specified in Car.max_seats.
 
-Note: if the current user is already signed up for a car in this trip, you can still submit a request to this endpoint; it will either move them from the old car to the new, or just not change anything if old and new are the same.
+Notes:
+* If the current user is already signed up for a car in this trip, you can still submit a request to this endpoint
+  * If they are signed up for a different car than the one they pass in, it will move them from one car to the next. **If you need to alert them in some way that they are leaving one car to join another, the front end will be in charge of such messaging**
+  * If they are already signed up for the exact car they are trying to join, nothing will happen. No error but also no action.
 ***
 Sample Request:
 ```
