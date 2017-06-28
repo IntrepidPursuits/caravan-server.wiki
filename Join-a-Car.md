@@ -5,6 +5,8 @@ Required:
 * User is already signed up for the trip (there is already a Signup tying the user to the trip)
 * The car exists, and belongs to the correct trip
 * As of right now, only one user can sign up for a given car; if that changes in the future, this endpoint will need to certify that the number of users in the car does not exceed the number specified in Car.max_seats.
+
+Note: if the current user is already signed up for a car in this trip, you can still submit a request to this endpoint; it will either move them from the old car to the new, or just not change anything if old and new are the same.
 ***
 Sample Request:
 ```
