@@ -11,7 +11,7 @@ Caravan Endpoints:
 * [Create:  ```POST /api/v1/trips```](https://github.com/IntrepidPursuits/caravan-server/wiki/Create-a-Trip-(Caravan))
 * [Show: ```GET /api/v1/trips/:id```](https://github.com/IntrepidPursuits/caravan-server/wiki/View-a-Trip-(Caravan))  
 * [Index: ```GET /api/users/:user_id/trips```](https://github.com/IntrepidPursuits/caravan-server/wiki/View-a-list-of-Trips-(Caravans)-for-a-User) 
-* Join a Caravan  -to be created shortly- ```POST /api/v1/signups```
+* [Join a Caravan: ```POST /api/v1/signups```](https://github.com/IntrepidPursuits/caravan-server/wiki/Sign-up-for-a-Trip-(Caravan))
 
 Car Endpoints:
 * [Create: ```POST /api/v1/cars```](https://github.com/IntrepidPursuits/caravan-server/wiki/Create-a-Car) 
