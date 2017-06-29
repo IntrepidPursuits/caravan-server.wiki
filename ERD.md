@@ -1,1 +1,1 @@
-[[/Users/rikikonikoff/documents/caravan-server.wiki/images/ERD.png]]
+![ERD](/images/ERD.png)
