@@ -10,7 +10,7 @@ POST /api/v1/cars HTTP/1.1
 Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDA4MzU3NDV9.K3-qto4hrCm9OIXO7NFHDrTYjIVol7DGB-O0Q93naKc
+Authorization: Bearer eyJ0eXAiOiJKgibberishtokenaccesstokenl7DGB-O0Q93naKc
 Cache-Control: no-cache
 Postman-Token: a0615c58-6ed2-9d4e-629a-4c3d026dd02a
 
