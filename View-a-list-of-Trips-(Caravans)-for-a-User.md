@@ -1,4 +1,4 @@
-# POST /api/v1/users/:user_id/trips
+# GET /api/v1/users/:user_id/trips
 
 Requirements:
 * The user must be authenticated
