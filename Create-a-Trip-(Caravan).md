@@ -29,6 +29,10 @@ Postman-Token: 1b721d90-1772-4193-1d2a-427ec5430068
 
 Example response:
 ```
+201 Created
+```
+
+```
 {
     "trip": {
         "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
@@ -56,5 +60,16 @@ Example response:
         "signups": [],
         "users": []
     }
+}
+```
+
+Example Bad Response (when trying to create a trip with a name that has already been taken):
+```
+422 Unprocessable Entity
+```
+
+```
+{
+    "errors": "Validation failed: Name has already been taken"
 }
 ```
