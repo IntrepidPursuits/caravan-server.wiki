@@ -3,6 +3,7 @@
 Requirements:
 * The user must be authenticated
 * User must be signed up for the car's trip
+* There cannot be multiple cars with the same name in the same trip
 
 Example Request:
 ```
@@ -24,6 +25,9 @@ Postman-Token: a0615c58-6ed2-9d4e-629a-4c3d026dd02a
 ```
 
 Example Response:
+```
+201 Created
+```
 ```
 {
     "car": {
