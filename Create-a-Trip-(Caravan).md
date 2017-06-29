@@ -4,6 +4,7 @@ NOTE: Soon, users will automatically be signed up when they create a trip, so th
 
 Requirements:
 * The user must be authenticated
+* Trip name must be unique
 
 Example request:
 ```
