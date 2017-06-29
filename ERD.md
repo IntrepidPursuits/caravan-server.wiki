@@ -1,1 +1,1 @@
-![(/images/ERD.png)]
+[[images/ERD.png]]
