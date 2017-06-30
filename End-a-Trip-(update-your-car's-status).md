@@ -78,12 +78,22 @@ Sample Response:
         },
         "locations": [
             {
-                "id": "96afe5a8-635f-47c4-b4b3-d4f3d0b2f5fe",
-                "car_id": "the right car id here",
-                "latitude": "3.492",
-                "longitude": "4.103",
-                "created_at": "2017-06-21T17:54:56.074Z",
-                "updated_at": "2017-06-21T17:54:56.074Z"
+                "id": "c3baa2fc-fb65-4f21-b0db-14bf05e75a4b",
+                "created_at": "2017-06-30T17:17:58.968Z",
+                "updated_at": "2017-06-30T17:17:58.968Z",
+                "car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+                "car_name": "Tweety",
+                "latitude": "12.5492",
+                "longitude": "1.349327"
+            },
+            {
+                "id": "faf59a21-1a2d-4d3e-8b6b-f1f6a7c7cd06",
+                "created_at": "2017-06-30T17:19:05.451Z",
+                "updated_at": "2017-06-30T17:19:05.451Z",
+                "car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+                "car_name": "Tweety",
+                "latitude": "13.3497234",
+                "longitude": "12.349327"
             }
         ]
     }
