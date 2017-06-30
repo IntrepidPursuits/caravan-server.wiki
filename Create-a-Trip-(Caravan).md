@@ -12,18 +12,18 @@ POST /api/v1/trips HTTP/1.1
 Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJmNDE3ZTdlMi1jNzJjLTRkNjktOTk4NC0xYTM2ZWE2NGY0ZjMiLCJleHAiOjE1MDExODA3MTl9.kuEp01aCQnBrOy81A7Yt9uop-gVzRBU4F-bVsKP-FQg
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkM...
 Cache-Control: no-cache
-Postman-Token: 1b721d90-1772-4193-1d2a-427ec5430068
+Postman-Token: fdb0898b-e890-4b90-0c41-8f216e105e7c
 
-{ 
+{
 	"trip": {
-		 "name": "Marjie's Test Trip",
-		 "departing_on": "Tue, 27 Jun 2017",
-		 "destination_address": "150 First St, Cambridge, MA",
-		 "destination_latitude": "42.3662828",
-		 "destination_longitude": "-71.0799079"
-	}	
+		"name": "A Really Awesome Adventure",
+		"departing_on": "Fri, 30 Jun 2017",
+		"destination_address": "153 Chiswick Rd, Boston, MA 02135",
+		"destination_latitude": 42.341293,
+		"destination_longitude": -71.154441
+	}
 }
 ```
 
@@ -35,30 +35,40 @@ Example response:
 ```
 {
     "trip": {
-        "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
-        "created_at": "2017-06-27T19:15:00.387Z",
-        "updated_at": "2017-06-27T19:15:00.387Z",
+        "id": "332fc36f-a843-4f75-acda-3236f04b02b1",
+        "created_at": "2017-06-30T16:59:48.644Z",
+        "updated_at": "2017-06-30T16:59:48.644Z",
         "cars": [],
-        "code": "050920",
+        "code": "167209",
         "creator": {
-            "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
-            "created_at": "2017-06-27T18:38:39.941Z",
-            "updated_at": "2017-06-27T18:38:39.941Z",
-            "name": "Marjie Lam",
-            "google_identity": null
+            "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+            "created_at": "2017-06-21T19:26:39.798Z",
+            "updated_at": "2017-06-21T19:26:39.798Z",
+            "name": "Jenny Shalai",
+            "google_identity": {
+                "id": "4f496740-8cb3-4ecb-991a-4acba601e302",
+                "email": "jshalai@intrepid.io",
+                "image": "https://lh5.googleusercontent.com/-l...ChaGYTLE4A/s96-c/photo.jpg",
+                "provider": "google",
+                "uid": "1082077735..1",
+                "user_id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+                "created_at": "2017-06-21T19:26:39.843Z",
+                "updated_at": "2017-06-22T20:06:34.699Z"
+            }
         },
-        "departing_on": "2017-06-27T00:00:00.000Z",
-        "destination_address": "150 First St, Cambridge, MA",
-        "destination_latitude": "42.3662828",
-        "destination_longitude": "-71.0799079",
-        "name": "Marjie's Test Trip",
-        "signed_up_users": [],
-        "invite_code": {
-            "id": "fb60dfe1-d614-4af7-a3e1-eb214d81b5e5",
-            "code": "050920"
-        },
-        "signups": [],
-        "users": []
+        "departing_on": "2017-06-30T00:00:00.000Z",
+        "destination_address": "153 Chiswick Rd, Boston, MA 02135",
+        "destination_latitude": "42.341293",
+        "destination_longitude": "-71.154441",
+        "name": "A Really Awesome Adventure",
+        "signed_up_users": [
+            {
+                "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+                "name": "Jenny Shalai",
+                "created_at": "2017-06-21T19:26:39.798Z",
+                "updated_at": "2017-06-21T19:26:39.798Z"
+            }
+        ]
     }
 }
 ```
