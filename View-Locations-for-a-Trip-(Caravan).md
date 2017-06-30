@@ -7,13 +7,14 @@ Requirements:
 
 Example request: 
 ```
-GET /api/v1/trips/e855af21-ea03-4bc0-8d6d-d034cff25eb5/locations HTTP/1.1
-Host: localhost:3000
+GET /api/v1/trips/6ebf7a47-1c96-4376-94a7-d78525b8bfe6/locations HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1ZmM3ZWM4ZS1kODFjLTQ4YWQtYTdhYi0zMWIwYmI5YTg3ZmQiLCJleHAiOjE1MDEwNzk3MzJ9.RWHmQE_xkXf8j_rehCrltd62vfqAysZMSGSmag4QPnw
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdW...
 Cache-Control: no-cache
-Postman-Token: b6b9f656-4a1b-d672-db53-2c5d458cba2d
+Postman-Token: 372c4610-d23c-f366-7c14-77598edb8c2b
+
 ```
 
 Example response:
@@ -23,15 +24,16 @@ Example response:
 ```
 {
     "trip_locations": {
-        "trip_id": "e855af21-ea03-4bc0-8d6d-d034cff25eb5",
+        "trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
         "last_locations": [
             {
-                "id": "432c1c87-480c-4566-b508-ef06c35524c4",
-                "car_id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
-                "latitude": "1.0",
-                "longitude": "2.0",
-                "created_at": "2017-06-21T18:33:31.889Z",
-                "updated_at": "2017-06-21T18:33:31.889Z"
+                "id": "faf59a21-1a2d-4d3e-8b6b-f1f6a7c7cd06",
+                "created_at": "2017-06-30T17:19:05.451Z",
+                "updated_at": "2017-06-30T17:19:05.451Z",
+                "car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+                "car_name": "Tweety",
+                "latitude": "13.3497234",
+                "longitude": "12.349327"
             },
             {
                 "id": "1b53b42b-18ea-47f1-8a53-208e38e2d7f3",
