@@ -21,6 +21,6 @@ Car Endpoints:
 
 Status-Related Endpoints:
 * [Start a Trip: ```PATCH /api/v1/cars/:car_id/status```](https://github.com/IntrepidPursuits/caravan-server/wiki/Start-a-Trip-(update-your-car's-status))
-* [End a Trip: ```PATCH /api/v1/cars/:car_id/status```](https://github.com/IntrepidPursuits/caravan-server/wiki/End-a-Trip-(update-your-car's-status))
 * [Add a Location: ```POST /api/v1/cars/:car_id/locations```](https://github.com/IntrepidPursuits/caravan-server/wiki/Add-a-Location)
 * [View Locations of all the Cars in the Caravan: ```GET api/v1/trips/:trip_id/locations```](https://github.com/IntrepidPursuits/caravan-server/wiki/View-Locations-for-a-Trip-(Caravan))
+* [End a Trip: ```PATCH /api/v1/cars/:car_id/status```](https://github.com/IntrepidPursuits/caravan-server/wiki/End-a-Trip-(update-your-car's-status))
