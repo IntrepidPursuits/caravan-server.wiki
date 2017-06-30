@@ -11,15 +11,15 @@ POST /api/v1/cars HTTP/1.1
 Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKgibberishtokenaccesstokenl7DGB-O0Q93naKc
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkM2Mw...
 Cache-Control: no-cache
-Postman-Token: a0615c58-6ed2-9d4e-629a-4c3d026dd02a
+Postman-Token: e54a45dc-04a9-909d-8c6c-1ce317ed5f99
 
 {
 	"car": {
-		"trip_id": "72aa6560-a581-4dd8-b5fd-4116f166bb2a",
+		"trip_id": "332fc36f-a843-4f75-acda-3236f04b02b1",
 		"max_seats": 1,
-                "name": "Love Bug"
+		"name": "Something Amazing, I guess"
 	}
 }
 ```
@@ -31,37 +31,37 @@ Example Response:
 ```
 {
     "car": {
-        "id": "fd270a62-487c-4390-afac-379ee5e7f541",
-        "created_at": "2017-06-29T14:36:04.357Z",
-        "updated_at": "2017-06-29T14:36:04.357Z",
+        "id": "f5dcfe43-d081-4d02-b940-99d75845e565",
+        "created_at": "2017-06-30T17:02:52.417Z",
+        "updated_at": "2017-06-30T17:02:52.417Z",
         "max_seats": 1,
-        "name": "Love Bug",
+        "name": "Something Amazing, I guess",
         "status": "not_started",
         "passengers": [
             {
-                "id": "b90abc09-f447-46ff-a87c-01c4252abedc",
-                "created_at": "2017-06-23T14:27:57.805Z",
-                "updated_at": "2017-06-23T14:27:57.805Z",
-                "name": "Riki",
-                "email": "kdfhskjhdf"
+                "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+                "created_at": "2017-06-21T19:26:39.798Z",
+                "updated_at": "2017-06-21T19:26:39.798Z",
+                "name": "Jenny Shalai",
+                "email": "jshalai@intrepid.io"
             }
         ],
         "trip": {
-            "id": "72aa6560-a581-4dd8-b5fd-4116f166bb2a",
-            "created_at": "2017-06-23T14:38:38.126Z",
-            "updated_at": "2017-06-23T14:38:38.126Z",
-            "code": "827405",
+            "id": "332fc36f-a843-4f75-acda-3236f04b02b1",
+            "created_at": "2017-06-30T16:59:48.644Z",
+            "updated_at": "2017-06-30T16:59:48.644Z",
+            "code": "167209",
             "creator": {
-                "id": "05c541c9-841b-4152-85c6-82cf60ca5e92",
-                "created_at": "2017-06-20T19:12:30.744Z",
-                "updated_at": "2017-06-20T19:12:30.744Z",
-                "name": "Riki Konikoff"
+                "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+                "created_at": "2017-06-21T19:26:39.798Z",
+                "updated_at": "2017-06-21T19:26:39.798Z",
+                "name": "Jenny Shalai"
             },
-            "departing_on": "-4712-01-01T00:00:00.000Z",
-            "destination_address": "150 First St, Cambridge, MA",
-            "destination_latitude": "123.2341",
-            "destination_longitude": "345.2344",
-            "name": "African Safari"
+            "departing_on": "2017-06-30T00:00:00.000Z",
+            "destination_address": "153 Chiswick Rd, Boston, MA 02135",
+            "destination_latitude": "42.341293",
+            "destination_longitude": "-71.154441",
+            "name": "A Really Awesome Adventure"
         },
         "locations": []
     }
