@@ -7,7 +7,7 @@ Requirements:
 
 
 ***
-Example Request:
+Sample Request:
 ```
 PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
 Host: localhost:3000
@@ -20,7 +20,7 @@ Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
 { "status": 2 }
 ```
 
-Alternate Example Request (with a string):
+Alternate Sample Request (with a string):
 ```
 PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
 Host: localhost:3000
@@ -33,7 +33,10 @@ Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
 { "status": "arrived" }
 ```
 
-Example Response:
+Sample Response:
+```
+200 OK
+```
 ```
 {
     "car": {
