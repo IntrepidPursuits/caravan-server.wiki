@@ -1,5 +1,10 @@
 To remove a user from a car (but not its associated trip), use ```PATCH /signups/:signup_id/leave```.
 
+Requirements:
+* User must be authenticated
+* User must be signed up for both the trip and the car
+** Signup will have a trip_id column and a car_id column, and will be valid
+
 Sample Request:
 ```
 PATCH /api/v1/signups/81a90702-5336-41b5-9beb-44d88107f7fa/leave HTTP/1.1
