@@ -26,6 +26,9 @@ Postman-Token: 67fb40c9-a327-2b0b-b958-2e9b79adc360
 
 Sample Response
 ```
+201 Created
+```
+```
 {
     "auth": {
         "access_token": "eyJ0eXAiOiJKkjarkljaekrj423jhajhkjh4po54u56rTbcTUwrWEkPnJHNYIqthhXmbnY",
