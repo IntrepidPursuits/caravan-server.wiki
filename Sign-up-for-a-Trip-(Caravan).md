@@ -29,6 +29,9 @@ Postman-Token: 68c735c8-557c-0332-a0c8-81a6ba9efa99
 
 Example response:
 ```
+201 Created
+```
+```
 {
     "signup": {
         "id": "505b6d83-2eca-4e4c-b283-f5209d45b9c9",
