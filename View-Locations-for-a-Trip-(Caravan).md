@@ -18,6 +18,9 @@ Postman-Token: b6b9f656-4a1b-d672-db53-2c5d458cba2d
 
 Example response:
 ```
+200 OK
+```
+```
 {
     "trip_locations": {
         "trip_id": "e855af21-ea03-4bc0-8d6d-d034cff25eb5",
