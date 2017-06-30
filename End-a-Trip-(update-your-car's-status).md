@@ -9,28 +9,32 @@ Requirements:
 ***
 Sample Request:
 ```
-PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
-Host: localhost:3000
+PATCH /api/v1/cars/e0fedfcf-b397-4abc-b24e-1acb9ce4b785/status HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDEwODE5MDB9.ETMJyn2Rl9ccX65W_xaZbu00IE9lfGCbyrCfSOKZ5Jo
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwZDhiODllZS1iZWZiLTRiN2QtOGIxNi0xNzRlMWU3NjU0MGEiLCJleHAiOjE1MDE0MzQ0MTd9.iPbnM-zfPeTfa4qMoMB48t4UP9yiMMw_lOgmWTzf4kQ
 Cache-Control: no-cache
-Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
+Postman-Token: 5b26132f-9931-b671-c83e-5c9498b6566f
 
-{ "status": 2 }
+{
+	"status": 2
+}
 ```
 
 Alternate Sample Request (with a string):
 ```
-PATCH /api/v1/cars/9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30/status HTTP/1.1
-Host: localhost:3000
+PATCH /api/v1/cars/e0fedfcf-b397-4abc-b24e-1acb9ce4b785/status HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJlYWNkODVkMC1iMzgwLTQwNmItYTQ2Ny0yYzJhYWY5ODVmNzIiLCJleHAiOjE1MDEwODE5MDB9.ETMJyn2Rl9ccX65W_xaZbu00IE9lfGCbyrCfSOKZ5Jo
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwZDhiODllZS1iZWZiLTRiN2QtOGIxNi0xNzRlMWU3NjU0MGEiLCJleHAiOjE1MDE0MzQ0MTd9.iPbnM-zfPeTfa4qMoMB48t4UP9yiMMw_lOgmWTzf4kQ
 Cache-Control: no-cache
-Postman-Token: 04e8236c-50fb-5baa-da26-f531ca1a8186
+Postman-Token: 5b26132f-9931-b671-c83e-5c9498b6566f
 
-{ "status": "arrived" }
+{
+	"status": "arrived"
+}
 ```
 
 Sample Response:
@@ -40,37 +44,37 @@ Sample Response:
 ```
 {
     "car": {
-        "id": "9eb1ff9d-5b12-4714-a0c0-53fa88fe2d30",
-        "created_at": "2017-06-21T16:29:29.802Z",
-        "updated_at": "2017-06-26T15:30:45.017Z",
+        "id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+        "created_at": "2017-06-27T21:04:04.928Z",
+        "updated_at": "2017-06-30T17:14:12.600Z",
         "max_seats": 1,
         "name": "Tweety",
         "status": "arrived",
         "passengers": [
             {
-                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
-                "created_at": "2017-06-21T16:28:55.476Z",
-                "updated_at": "2017-06-21T16:28:55.476Z",
-                "name": "Marjie Lam",
-                "email": "mlam@intrepid.io"
+                "id": "0d8b89ee-befb-4b7d-8b16-174e1e76540a",
+                "created_at": "2017-06-27T01:36:47.770Z",
+                "updated_at": "2017-06-27T01:36:47.770Z",
+                "name": "Steve Galbraith",
+                "email": "galbernator@gmail.com"
             }
         ],
         "trip": {
-            "id": "e855af21-ea03-4bc0-8d6d-d034cff25eb5",
-            "created_at": "2017-06-21T16:29:22.709Z",
-            "updated_at": "2017-06-21T16:29:22.709Z",
-            "code": "62970a",
+            "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
+            "created_at": "2017-06-27T19:15:00.387Z",
+            "updated_at": "2017-06-27T19:15:00.387Z",
+            "code": "050920",
             "creator": {
-                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
-                "created_at": "2017-06-21T16:28:55.476Z",
-                "updated_at": "2017-06-21T16:28:55.476Z",
+                "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
+                "created_at": "2017-06-27T18:38:39.941Z",
+                "updated_at": "2017-06-27T18:38:39.941Z",
                 "name": "Marjie Lam"
             },
-            "departing_on": "-4712-01-01T00:00:00.000Z",
-            "destination_address": "123 sesame st",
-            "destination_latitude": "1.233235",
-            "destination_longitude": "3.453453",
-            "name": "Ski Trip"
+            "departing_on": "2017-06-27T00:00:00.000Z",
+            "destination_address": "150 First St, Cambridge, MA",
+            "destination_latitude": "42.3662828",
+            "destination_longitude": "-71.0799079",
+            "name": "Marjie's Test Trip"
         },
         "locations": [
             {
