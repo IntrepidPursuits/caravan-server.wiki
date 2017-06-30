@@ -17,6 +17,9 @@ Postman-Token: d44e2f43-def3-e932-abe4-09346e8c3da9
 ```
 Sample Response
 ```
+200 OK
+```
+```
 {
     "car": {
         "id": "fd270a62-487c-4390-afac-379ee5e7f541",
