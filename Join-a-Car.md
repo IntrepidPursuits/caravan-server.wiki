@@ -13,19 +13,19 @@ Notes:
 ***
 Sample Request:
 ```
-PATCH /api/v1/signups/7c2b82d2-fd92-4f2c-8f5e-1e39a34dbddc HTTP/1.1
-Host: localhost:3000
-Authorization: Bearer some_actual_access_token
+PATCH /api/v1/signups/48a56a9c-3041-4392-878f-02a2898ac936 HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwZDh...
 Cache-Control: no-cache
-Postman-Token: 282729ca-6e6e-ae74-ba5d-6b72b720c5fa
+Postman-Token: 51d89009-627c-ab6c-3fa8-e1033fa5ab08
 
 {
-      "signup": {
-		"trip_id": "67944e41-94b8-4771-81d5-0ef166e98858",
-		"car_id": "d6f0d1ae-8ec9-4dc8-896e-b0a60b37848a"
-      }
+	"signup": {
+		"trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
+		"car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785"
+	}
 }
 ```
 
@@ -36,40 +36,40 @@ Sample Response:
 ```
 {
     "car": {
-        "id": "d6f0d1ae-8ec9-4dc8-896e-b0a60b37848a",
-        "created_at": "2017-06-26T21:01:05.890Z",
-        "updated_at": "2017-06-26T21:01:05.890Z",
+        "id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+        "created_at": "2017-06-27T21:04:04.928Z",
+        "updated_at": "2017-06-27T21:04:04.928Z",
         "max_seats": 1,
-        "name": "Boogy Baby",
+        "name": "Tweety",
         "status": "not_started",
         "passengers": [
             {
-                "id": "b90abc09-f447-46ff-a87c-01c4252abedc",
-                "created_at": "2017-06-23T14:27:57.805Z",
-                "updated_at": "2017-06-23T14:27:57.805Z",
-                "name": "Riki",
-                "email": "kdfhskjhdf"
+                "id": "0d8b89ee-befb-4b7d-8b16-174e1e76540a",
+                "created_at": "2017-06-27T01:36:47.770Z",
+                "updated_at": "2017-06-27T01:36:47.770Z",
+                "name": "Steve Galbraith",
+                "email": "galbernator@gmail.com"
             }
         ],
         "trip": {
-            "id": "67944e41-94b8-4771-81d5-0ef166e98858",
-            "created_at": "2017-06-21T19:47:07.923Z",
-            "updated_at": "2017-06-21T19:47:07.923Z",
-            "code": "294820",
+            "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
+            "created_at": "2017-06-27T19:15:00.387Z",
+            "updated_at": "2017-06-27T19:15:00.387Z",
+            "code": "050920",
             "creator": {
-                "id": "05c541c9-841b-4152-85c6-82cf60ca5e92",
-                "created_at": "2017-06-20T19:12:30.744Z",
-                "updated_at": "2017-06-20T19:12:30.744Z",
-                "name": "Riki Konikoff"
+                "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
+                "created_at": "2017-06-27T18:38:39.941Z",
+                "updated_at": "2017-06-27T18:38:39.941Z",
+                "name": "Marjie Lam"
             },
-            "departing_on": "-4712-01-01T00:00:00.000Z",
-            "destination_address": "123 Main St",
-            "destination_latitude": "1.37345",
-            "destination_longitude": "2.284735",
-            "name": "My Trip",
+            "departing_on": "2017-06-27T00:00:00.000Z",
+            "destination_address": "150 First St, Cambridge, MA",
+            "destination_latitude": "42.3662828",
+            "destination_longitude": "-71.0799079",
+            "name": "Marjie's Test Trip",
             "invite_code": {
-                "id": "c0a391ce-c8b7-4cd9-bb71-0e6be50b2e34",
-                "code": "294820"
+                "id": "fb60dfe1-d614-4af7-a3e1-eb214d81b5e5",
+                "code": "050920"
             }
         },
         "locations": []
