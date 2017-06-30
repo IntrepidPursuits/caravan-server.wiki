@@ -1,20 +1,20 @@
 # GET /api/v1/cars/:id
 
 Requirements:
-* User must be logged in
+* User must be authenticated
 * User must be signed up for the car's trip
 * The car must exist (you need a valid car id in order to view a car)
 ***
 
 Sample Request
 ```
-GET /api/v1/cars/52c77de4-444b-4f32-82de-29c9cd8a79af HTTP/1.1
-Host: localhost:3000
+GET /api/v1/cars/e0fedfcf-b397-4abc-b24e-1acb9ce4b785 HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1ZmM3ZWM4ZS1kODFjLTQ4YWQtYTdhYi0zMWIwYmI5YTg3ZmQiLCJleHAiOjE1MDEwNzk3MzJ9.RWHmQE_xkXf8j_rehCrltd62vfqAysZMSGSmag4QPnw
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIw...
 Cache-Control: no-cache
-Postman-Token: 629a9a8b-caa5-dc7f-fdc5-860c25f043a7
+Postman-Token: 105ca80a-b569-b782-5a1d-6b51b76a2f52
 ```
 
 Sample Response
@@ -24,48 +24,31 @@ Sample Response
 ```
 {
     "car": {
-        "id": "52c77de4-444b-4f32-82de-29c9cd8a79af",
-        "created_at": "2017-06-26T14:44:57.837Z",
-        "updated_at": "2017-06-26T14:47:39.584Z",
+        "id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
+        "created_at": "2017-06-27T21:04:04.928Z",
+        "updated_at": "2017-06-27T21:04:04.928Z",
         "max_seats": 1,
-        "name": "Speedy",
-        "status": "in_transit",
-        "passengers": [
-            {
-                "id": "5fc7ec8e-d81c-48ad-a7ab-31b0bb9a87fd",
-                "created_at": "2017-06-26T14:35:14.518Z",
-                "updated_at": "2017-06-26T14:35:14.518Z",
-                "name": "Mickey Mouse",
-                "email": "heyitsmickey@gmail.com"
-            }
-        ],
+        "name": "Tweety",
+        "status": "not_started",
+        "passengers": [],
         "trip": {
-            "id": "e855af21-ea03-4bc0-8d6d-d034cff25eb5",
-            "created_at": "2017-06-21T16:29:22.709Z",
-            "updated_at": "2017-06-21T16:29:22.709Z",
-            "code": "62970a",
+            "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
+            "created_at": "2017-06-27T19:15:00.387Z",
+            "updated_at": "2017-06-27T19:15:00.387Z",
+            "code": "050920",
             "creator": {
-                "id": "eacd85d0-b380-406b-a467-2c2aaf985f72",
-                "created_at": "2017-06-21T16:28:55.476Z",
-                "updated_at": "2017-06-21T16:28:55.476Z",
+                "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
+                "created_at": "2017-06-27T18:38:39.941Z",
+                "updated_at": "2017-06-27T18:38:39.941Z",
                 "name": "Marjie Lam"
             },
-            "departing_on": "-4712-01-01T00:00:00.000Z",
-            "destination_address": "123 sesame st",
-            "destination_latitude": "1.233235",
-            "destination_longitude": "3.453453",
-            "name": "Ski Trip"
+            "departing_on": "2017-06-27T00:00:00.000Z",
+            "destination_address": "150 First St, Cambridge, MA",
+            "destination_latitude": "42.3662828",
+            "destination_longitude": "-71.0799079",
+            "name": "Marjie's Test Trip"
         },
-        "locations": [
-            {
-                "id": "2ab585c2-886a-4012-bbd1-d895f5562997",
-                "car_id": "52c77de4-444b-4f32-82de-29c9cd8a79af",
-                "latitude": "123.456",
-                "longitude": "456.789",
-                "created_at": "2017-06-26T14:47:58.722Z",
-                "updated_at": "2017-06-26T14:47:58.722Z"
-            }
-        ]
+        "locations": []
     }
 }
 ```
