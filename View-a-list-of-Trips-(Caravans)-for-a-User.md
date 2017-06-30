@@ -18,6 +18,9 @@ Postman-Token: c5105532-a9f7-c3c3-4c94-bcac1b4f52e3
 
 Example Response:
 ```
+200 OK
+```
+```
 {
     "trips": [
         {
