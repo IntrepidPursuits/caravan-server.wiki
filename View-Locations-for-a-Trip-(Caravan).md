@@ -38,18 +38,11 @@ Example response:
             {
                 "id": "1b53b42b-18ea-47f1-8a53-208e38e2d7f3",
                 "car_id": "32b2296b-6d69-4a49-9aa7-43e00feeb6bd",
+                "car_name": "Wabbit",
                 "latitude": "123.123",
                 "longitude": "456.456",
                 "created_at": "2017-06-21T19:09:47.648Z",
                 "updated_at": "2017-06-21T19:09:47.648Z"
-            },
-            {
-                "id": "2ab585c2-886a-4012-bbd1-d895f5562997",
-                "car_id": "52c77de4-444b-4f32-82de-29c9cd8a79af",
-                "latitude": "123.456",
-                "longitude": "456.789",
-                "created_at": "2017-06-26T14:47:58.722Z",
-                "updated_at": "2017-06-26T14:47:58.722Z"
             }
         ]
     }
