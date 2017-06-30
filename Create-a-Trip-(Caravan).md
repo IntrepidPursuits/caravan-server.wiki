@@ -1,7 +1,5 @@
 # POST api/v1/trips
 
-NOTE: Soon, users will automatically be signed up when they create a trip, so the creator will be listed in the list of signed up users in the response.
-
 Requirements:
 * The user must be authenticated
 * Trip name must be unique
@@ -12,18 +10,18 @@ POST /api/v1/trips HTTP/1.1
 Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkM...
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJmNDE3ZTdlMi1jNzJjLTRkNjktOTk4NC0xYTM2ZWE2NGY0ZjMiLCJleHAiOjE1MDExODA3MTl9.kuEp01aCQnBrOy81A7Yt9uop-gVzRBU4F-bVsKP-FQg
 Cache-Control: no-cache
-Postman-Token: fdb0898b-e890-4b90-0c41-8f216e105e7c
+Postman-Token: 5d741306-032c-d8e1-dcba-e5fac28addd0
 
-{
+{ 
 	"trip": {
-		"name": "A Really Awesome Adventure",
-		"departing_on": "Fri, 30 Jun 2017",
-		"destination_address": "153 Chiswick Rd, Boston, MA 02135",
-		"destination_latitude": 42.341293,
-		"destination_longitude": -71.154441
-	}
+		 "name": "Marjie's Other Test Trip",
+		 "departing_on": "Fri, 29 Jun 2017",
+		 "destination_address": "150 First St, Cambridge, MA",
+		 "destination_latitude": "42.3662828",
+		 "destination_longitude": "-71.0799079"
+	}	
 }
 ```
 
@@ -35,38 +33,29 @@ Example response:
 ```
 {
     "trip": {
-        "id": "332fc36f-a843-4f75-acda-3236f04b02b1",
-        "created_at": "2017-06-30T16:59:48.644Z",
-        "updated_at": "2017-06-30T16:59:48.644Z",
+        "id": "b23726dd-5f43-4e60-8d0c-3b04959e690c",
+        "created_at": "2017-06-30T18:57:31.747Z",
+        "updated_at": "2017-06-30T18:57:31.747Z",
         "cars": [],
-        "code": "167209",
+        "code": "652422",
         "creator": {
-            "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
-            "created_at": "2017-06-21T19:26:39.798Z",
-            "updated_at": "2017-06-21T19:26:39.798Z",
-            "name": "Jenny Shalai",
-            "google_identity": {
-                "id": "4f496740-8cb3-4ecb-991a-4acba601e302",
-                "email": "jshalai@intrepid.io",
-                "image": "https://lh5.googleusercontent.com/-l...ChaGYTLE4A/s96-c/photo.jpg",
-                "provider": "google",
-                "uid": "1082077735..1",
-                "user_id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
-                "created_at": "2017-06-21T19:26:39.843Z",
-                "updated_at": "2017-06-22T20:06:34.699Z"
-            }
+            "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
+            "created_at": "2017-06-27T18:38:39.941Z",
+            "updated_at": "2017-06-27T18:38:39.941Z",
+            "name": "Marjie Lam",
+            "google_identity": null
         },
-        "departing_on": "2017-06-30T00:00:00.000Z",
-        "destination_address": "153 Chiswick Rd, Boston, MA 02135",
-        "destination_latitude": "42.341293",
-        "destination_longitude": "-71.154441",
-        "name": "A Really Awesome Adventure",
+        "departing_on": "2017-06-29T00:00:00.000Z",
+        "destination_address": "150 First St, Cambridge, MA",
+        "destination_latitude": "42.3662828",
+        "destination_longitude": "-71.0799079",
+        "name": "Marjie's Other Test Trip",
         "signed_up_users": [
             {
-                "id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
-                "name": "Jenny Shalai",
-                "created_at": "2017-06-21T19:26:39.798Z",
-                "updated_at": "2017-06-21T19:26:39.798Z"
+                "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
+                "name": "Marjie Lam",
+                "created_at": "2017-06-27T18:38:39.941Z",
+                "updated_at": "2017-06-27T18:38:39.941Z"
             }
         ]
     }
