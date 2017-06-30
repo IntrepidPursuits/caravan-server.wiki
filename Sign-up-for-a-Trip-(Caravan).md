@@ -12,18 +12,18 @@ Notes:
 Example request:
 ```
 POST /api/v1/signups HTTP/1.1
-Host: localhost:3000
+Host: caravan-server-staging.herokuapp.com
 Accept: application/vnd.caravan-server.com; version=1
 Content-Type: application/json
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1ZmM3ZWM4ZS1kODFjLTQ4YWQtYTdhYi0zMWIwYmI5YTg3ZmQiLCJleHAiOjE1MDEwNzk3MzJ9.RWHmQE_xkXf8j_rehCrltd62vfqAysZMSGSmag4QPnw
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIzM1ODN9.5mFBxmFUzQwMs0Gb...
 Cache-Control: no-cache
-Postman-Token: 68c735c8-557c-0332-a0c8-81a6ba9efa99
+Postman-Token: b20d8e31-9929-83b2-4f13-0bc65a69e64c
 
 {
 	"signup": {
-		"trip_id": "39a3f78d-8583-42ca-bf98-3a0c5781b9cd"
+		"trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6"
 	},
-	"invite_code": "191450"
+	"invite_code": "050920"
 }
 ```
 
@@ -34,11 +34,11 @@ Example response:
 ```
 {
     "signup": {
-        "id": "505b6d83-2eca-4e4c-b283-f5209d45b9c9",
-        "created_at": "2017-06-26T14:36:10.575Z",
-        "updated_at": "2017-06-26T14:36:10.575Z",
-        "trip_id": "39a3f78d-8583-42ca-bf98-3a0c5781b9cd",
-        "user_id": "5fc7ec8e-d81c-48ad-a7ab-31b0bb9a87fd"
+        "id": "8f86dbb8-2b98-4a1d-b5ba-ea8c7d7b3153",
+        "created_at": "2017-06-30T16:54:15.537Z",
+        "updated_at": "2017-06-30T16:54:15.537Z",
+        "trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
+        "user_id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b"
     }
 }
 ```
