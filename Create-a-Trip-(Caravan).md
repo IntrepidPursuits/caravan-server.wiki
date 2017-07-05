@@ -1,5 +1,7 @@
 # POST api/v1/trips
 
+Coming soon! Trip names will no longer need to be unique (see CAR-91).
+
 Requirements:
 * The user must be authenticated
 * Trip name must be unique
