@@ -17,6 +17,7 @@ Postman-Token: 94409db8-ac69-5d3e-ccd5-e751078177ec
 
 {
 	"location": {
+                "direction": 53,
 		"latitude": 12.5492,
 		"longitude": 1.349327
 	}
@@ -35,6 +36,7 @@ Sample response:
                 "updated_at": "2017-06-30T17:17:58.968Z",
                 "car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
                 "car_name": "Tweety",
+                "direction": 53,
                 "latitude": "12.5492",
                 "longitude": "1.349327",
                 "car": {
@@ -51,28 +53,7 @@ Sample response:
                             "created_at": "2017-06-27T01:36:47.770Z",
                             "updated_at": "2017-06-27T01:36:47.770Z"
                         }
-                    ],
-                    "trip": {
-                        "id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
-                        "created_at": "2017-06-27T19:15:00.387Z",
-                        "updated_at": "2017-06-27T19:15:00.387Z",
-                        "code": "050920",
-                        "creator": {
-                            "id": "f417e7e2-c72c-4d69-9984-1a36ea64f4f3",
-                            "created_at": "2017-06-27T18:38:39.941Z",
-                            "updated_at": "2017-06-27T18:38:39.941Z",
-                            "name": "Marjie Lam",
-                            "google_identity": null
-                        },
-                        "departing_on": "2017-06-27T00:00:00.000Z",
-                        "destination_address": "150 First St, Cambridge, MA",
-                        "destination_latitude": "42.3662828",
-                        "destination_longitude": "-71.0799079",
-                        "name": "Marjie's Test Trip",
-                        "invite_code": {
-                            "id": "fb60dfe1-d614-4af7-a3e1-eb214d81b5e5",
-                            "code": "050920"
-                        }
+                      ]
                     }
                 }
             }
