@@ -32,6 +32,7 @@ Example response:
                 "updated_at": "2017-06-30T17:19:05.451Z",
                 "car_id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
                 "car_name": "Tweety",
+                "direction": 135,
                 "latitude": "13.3497234",
                 "longitude": "12.349327"
             },
@@ -41,6 +42,7 @@ Example response:
                 "updated_at": "2017-06-21T19:09:47.648Z",
                 "car_id": "32b2296b-6d69-4a49-9aa7-43e00feeb6bd",
                 "car_name": "Wabbit",
+                "direction": 152,
                 "latitude": "123.123",
                 "longitude": "456.456"
             }
