@@ -62,13 +62,30 @@ Example response:
 }
 ```
 
-Example Bad Response (when trying to create a trip with a name that has already been taken):
+Example Bad Request:
 ```
-422 Unprocessable Entity
+POST /api/v1/trips HTTP/1.1
+Host: caravan-server-staging.herokuapp.com
+Accept: application/vnd.caravan-server.com; version=1
+Content-Type: application/json
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJmNDE3ZTdlMi1jNzJjLTRkNjktOTk4NC0xYTM2ZWE2NGY0ZjMiLCJleHAiOjE1MDExODA3MTl9.kuEp01aCQnBrOy81A7Yt9uop-gVzRBU4F-bVsKP-FQg
+Cache-Control: no-cache
+Postman-Token: 3a751746-91a6-e819-52a8-84917824c064
+
+{ 
+	"trip": {
+		
+	}
+}
+```
+
+Example Bad Response:
+```
+400 Bad Request
 ```
 
 ```
 {
-    "errors": "Validation failed: Name has already been taken"
+    "errors": "param is missing or the value is empty: trip"
 }
 ```
