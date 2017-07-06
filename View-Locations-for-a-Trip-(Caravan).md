@@ -4,6 +4,7 @@ This endpoint returns the most recent locations for each car in a trip (same dat
 
 Requirements:
 * The user must be authenticated
+* User must be signed up for the trip
 
 Example request: 
 ```
