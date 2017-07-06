@@ -2,7 +2,7 @@
 
 Requirements:
 * The user must be authenticated
-* The user must be signed up for the car they're adding a location for
+* The user must be signed up for the car they're adding a location for (and the corresponding trip)
 * The car must have a status of "In Transit" or "Arrived"; it cannot add a location if the car is "Not Started"
 
 Sample request:
