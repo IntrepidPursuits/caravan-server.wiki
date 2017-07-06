@@ -53,8 +53,7 @@ Sample response:
                             "created_at": "2017-06-27T01:36:47.770Z",
                             "updated_at": "2017-06-27T01:36:47.770Z"
                         }
-                      ]
-                    }
+                    ]
                 }
             }
         ]
