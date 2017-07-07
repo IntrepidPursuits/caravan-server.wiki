@@ -39,22 +39,6 @@ Sample response:
                 "direction": 53,
                 "latitude": "12.5492",
                 "longitude": "1.349327",
-                "car": {
-                    "id": "e0fedfcf-b397-4abc-b24e-1acb9ce4b785",
-                    "created_at": "2017-06-27T21:04:04.928Z",
-                    "updated_at": "2017-06-30T17:17:13.015Z",
-                    "max_seats": 1,
-                    "name": "Tweety",
-                    "status": "in_transit",
-                    "passengers": [
-                        {
-                            "id": "0d8b89ee-befb-4b7d-8b16-174e1e76540a",
-                            "name": "Steve Galbraith",
-                            "created_at": "2017-06-27T01:36:47.770Z",
-                            "updated_at": "2017-06-27T01:36:47.770Z"
-                        }
-                    ]
-                }
             }
         ]
     }
