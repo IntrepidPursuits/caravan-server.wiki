@@ -4,7 +4,7 @@ Required:
 * Authorized user
 * User is already signed up for the trip (there is already a Signup tying the user to the trip)
 * The car exists, and belongs to the correct trip
-* As of right now, only one user can sign up for a given car; if that changes in the future, this endpoint will need to certify that the number of users in the car does not exceed the number specified in Car.max_seats.
+* The car is not yet full (car.users < car.max_seats)
 
 Notes:
 * If the current user is already signed up for a car in this trip, you can still submit a request to this endpoint
