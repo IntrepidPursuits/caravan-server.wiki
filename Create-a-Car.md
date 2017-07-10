@@ -4,6 +4,7 @@ Requirements:
 * The user must be authenticated
 * User must be signed up for the car's trip
 * There cannot be multiple cars with the same name in the same trip
+* If the user already "owns" a car on this trip, a request to this endpoint will fail.
 
 Example Request:
 ```
