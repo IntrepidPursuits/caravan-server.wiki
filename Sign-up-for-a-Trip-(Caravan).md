@@ -35,7 +35,8 @@ Example response:
         "created_at": "2017-06-30T16:54:15.537Z",
         "updated_at": "2017-06-30T16:54:15.537Z",
         "trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6",
-        "user_id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b"
+        "user_id": "d3c08a57-b9b3-4e16-8929-0f957ec2a30b",
+        "car_id": nil
     }
 }
 ```
