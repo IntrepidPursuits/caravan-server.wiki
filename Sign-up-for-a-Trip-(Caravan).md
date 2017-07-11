@@ -20,9 +20,6 @@ Cache-Control: no-cache
 Postman-Token: b20d8e31-9929-83b2-4f13-0bc65a69e64c
 
 {
-	"signup": {
-		"trip_id": "6ebf7a47-1c96-4376-94a7-d78525b8bfe6"
-	},
 	"invite_code": "050920"
 }
 ```
