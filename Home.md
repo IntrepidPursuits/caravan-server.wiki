@@ -16,7 +16,7 @@ Caravan Endpoints:
 Car Endpoints:
 * [Create: ```POST /api/v1/cars```](https://github.com/IntrepidPursuits/caravan-server/wiki/Create-a-Car) 
 * [Show: ```GET /api/v1/cars/:id```](https://github.com/IntrepidPursuits/caravan-server/wiki/View-a-Car) 
-* [Join a Car: ```PATCH /api/v1/signups/:id```](https://github.com/IntrepidPursuits/caravan-server/wiki/Join-a-Car) 
+* [Join a Car: ```PATCH /api/v1/cars/:car_id/join```](https://github.com/IntrepidPursuits/caravan-server/wiki/Join-a-Car) 
 * [Leave a Car: ```PATCH /api/v1/cars/:car_id/leave```](https://github.com/IntrepidPursuits/caravan-server/wiki/Leave-a-Car)
 
 Status-Related Endpoints:
